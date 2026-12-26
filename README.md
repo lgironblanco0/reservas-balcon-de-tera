@@ -7,7 +7,15 @@ Sistema de reservas de una casa rural con 5 habitaciones. El cliente reserva en 
 
 ## Probarlo
 
-Hace falta Node.js 22 o posterior.
+Hace falta Node.js 22 o posterior y PostgreSQL. Con Docker, este comando arranca uno para las pruebas:
+
+```
+docker run --name reservas-pruebas -e POSTGRES_PASSWORD=postgres -p 5432:5432 -d postgres:17
+```
+
+Las pruebas crean una base de datos temporal y la borran al terminar. Si tu PostgreSQL está en otra dirección, indícala en la variable `BD_PRUEBAS_URL`.
+
+Después:
 
 ```
 npm ci
