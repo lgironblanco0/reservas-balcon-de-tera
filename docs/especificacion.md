@@ -3,17 +3,18 @@
 Aprobada por Luis el 26 de diciembre de 2026.
 
 ## Qué hace el cliente
-1. Elige entrada, salida y número de personas.
-2. Ve los tipos de habitación libres (matrimonio o dos camas) y el precio total.
+1. Abre un calendario que muestra qué días quedan habitaciones libres.
+2. Elige entrada, salida y número de personas, y ve los tipos libres (matrimonio o dos camas) con el precio total.
 3. Deja nombre, teléfono y correo.
 4. Recibe la confirmación al momento, en pantalla y por correo.
 
 ## Qué hace el hotel
 1. Entra en un panel con contraseña.
-2. Ve un calendario con las cinco habitaciones en filas y los días en columnas.
+2. Ve un calendario con las cinco habitaciones en filas y los días en columnas. Cada reserva es un bloque que ocupa lo que dura la estancia.
 3. Apunta las reservas de teléfono y de Booking.
-4. Mueve una reserva de habitación para encajar el rompecabezas.
+4. Mueve un bloque a otra habitación para encajar el rompecabezas.
 5. Cancela reservas y bloquea habitaciones, por ejemplo por una avería.
+6. Recibe los avisos por correo y también en el panel.
 
 ## Habitaciones
 - Matrimonio: 1, 2, 3 y 5.
@@ -32,7 +33,7 @@ Aprobada por Luis el 26 de diciembre de 2026.
 | R7 | Una reserva cancelada libera sus noches al instante. | Se cancela a Ana y sus fechas vuelven a salir libres. |
 | R8 | Cada reserva indica su origen: web, teléfono o Booking. | El panel permite ver solo las de Booking. |
 | R9 | No hay mínimo ni máximo de noches. | Se puede reservar una noche, un mes o un año si la habitación está libre todo ese tiempo. |
-| R10 | Una reserva de 3 noches o más se confirma sola y avisa al hotel como larga estancia. | Una reserva de 2 noches no genera ese aviso. Una de 3 noches sí. |
+| R10 | Una reserva de 3 noches o más se confirma sola y avisa al hotel como larga estancia, por correo y en el panel. | Una reserva de 2 noches no genera ese aviso. Una de 3 noches sí, en los dos sitios. |
 
 ## Fuera de esta versión
 - Pagos por internet y señal.
