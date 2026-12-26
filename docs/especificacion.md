@@ -34,6 +34,7 @@ Aprobada por Luis el 26 de diciembre de 2026.
 | R8 | Cada reserva indica su origen: web, teléfono o Booking. | El panel permite ver solo las de Booking. |
 | R9 | No hay mínimo ni máximo de noches. | Se puede reservar una noche, un mes o un año si la habitación está libre todo ese tiempo. |
 | R10 | Una reserva de 3 noches o más se confirma sola y avisa al hotel como larga estancia, por correo y en el panel. | Una reserva de 2 noches no genera ese aviso. Una de 3 noches sí, en los dos sitios. |
+| R11 | Una habitación admite 2 personas como máximo, sin camas supletorias. Provisional, hasta que lo confirme el hotel. | Una reserva de 2 personas entra. Una de 3 personas en la misma habitación se rechaza. |
 
 ## Fuera de esta versión
 - Pagos por internet y señal.
@@ -42,7 +43,7 @@ Aprobada por Luis el 26 de diciembre de 2026.
 - Envío automático de datos a SES.Hospedajes.
 
 ## Preguntas abiertas
-- Capacidad de cada habitación y camas supletorias (antes de la entrega 2).
+- Capacidad real de cada habitación y camas supletorias (ahora se suponen 2 personas, R11).
 - Cómo están dadas de alta las habitaciones en Booking.
 - Precios por tipo y temporada, antelación y cancelación (antes de la entrega 4).
 - Contrato y precio de las estancias de meses, con la gestoría.

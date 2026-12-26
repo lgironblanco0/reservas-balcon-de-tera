@@ -5,7 +5,11 @@ Las reglas están en docs/especificacion.md. Léelas antes de programar.
 
 ## Comandos
 - `npm ci`: instala las dependencias.
-- `npm run comprobar`: revisa los tipos y ejecuta las pruebas.
+- `npm run comprobar`: revisa los tipos y ejecuta las pruebas. Necesita PostgreSQL (ver README.md).
+
+## Dónde está cada cosa
+- `supabase/migrations/`: la base de datos. No cambies una migración ya fusionada: añade otra.
+- `src/`: el código. `pruebas/`: las pruebas, contra una base de datos temporal.
 
 ## Cómo trabajar
 - Una tarea por rama. No empieces otra sin aprobación.
