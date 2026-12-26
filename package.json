@@ -1,0 +1,18 @@
+{
+  "name": "reservas-balcon-de-tera",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "tipos": "tsc --noEmit",
+    "pruebas": "vitest run",
+    "comprobar": "npm run tipos && npm run pruebas"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}
